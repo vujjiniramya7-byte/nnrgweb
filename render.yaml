@@ -12,8 +12,7 @@ services:
     envVars:
       - key: GROQ_API_KEY
         sync: false     # you will enter this manually in the Render dashboard
-      - key: ADMIN_API_KEY
-        value: nnrg_admin_2024   # change this!
+    
       - key: VECTOR_STORE_BACKEND
         value: faiss
     disk:
